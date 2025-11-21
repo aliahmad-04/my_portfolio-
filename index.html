@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap Icons (adds .bi classes) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.4/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav_bar">           
+        <a href="" id="logo">ALI <font color="#f12043">.</font></a>
+        <i class="bi bi-list" id="main_menu"></i>
+        <nav class="nav_links">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+    <!-- home section -->
+    <section class="home" id="home">
+        <div class="home_detail">
+            <h1>Ali Ahmad</h1>
+            <h2>I'm a Web Developer</h2>
+            <p>Welcome to my personal portfolio website. I am a passionate developer with expertise in web development, JavaScript and C++. Explore my projects and skills below.</p>
+           <div class="btn-sci">
+            <a href="#" class="btn hire_btn">Hire Me</a>
+            <a href="/Images/my_cv.pdf" download class="btn download_btn">Download CV</a>
+           </div>
+        </div>
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="images/Ali.jpg" alt="Ali Ahmad">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about section -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="Images/about-pic-4.jpg" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title active-tab">About Me</h1>
+                    <p>I am a passionate web developer with a strong background in JavaScript and C++. I love creating dynamic and responsive web applications that provide a great user experience. </p>
+                    <div class="tab-title">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('projects')">Projects</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>C++</li>
+                            <li>Bootstrap</li>
+                            <li>PHP</li>
+                            <li>Laravel</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="projects">
+                        <ul>
+                            <li>Baroque e-commerce Website</li>
+                            <li>Personal Portfolio Website</li>
+                            <li>Blog Website</li>
+                            <li>QR Code Generator in JavaScript</li>
+                            <li>To-Do List Mini Project</li>
+                            <li>Generate a Random Password</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Matriculation</span><br>Unique Group of Institute</li>
+                            <li><span>Intermediate</span><br>Aspire Group of Colleges</li>
+                            <li><span>Bachelor's in Computer Science (Current)</span><br>Virtual University</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- services section -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="bi bi-code-slash"></i>
+                    <h3>Front-end Development</h3>
+                    <p>Creating responsive and dynamic websites using HTML, CSS, Bootstrap and React.</p>
+                    <a href="#">Learn More</a>
+                </div>
+                <div>
+                    <i class="bi bi-code-square"></i>
+                    <h3>Back-end Development</h3>
+                    <p>Creating responsive and dynamic websites using PHP, MySQL, Laravel and Node.js.</p>
+                    <a href="#">Learn More</a>
+                </div>
+                <div>
+                    <i class="bi bi-code"></i>
+                    <h3>Full-stack Development</h3>
+                    <p>Creating responsive and dynamic websites using MongoDB, Express.js, React, and Node.js.</p>
+                    <a href="#">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- -----------Portfolio section ----------- -->
+ <div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title active-tab">Projects</h1>
+        <div class="project-list">
+            <div class="project">
+                <img src="Images/qr-code.png" alt="">
+                <div class="layer">
+                    <h3>QR Code Generator</h3>
+                    <p>A web application that generates QR codes for URLs and text using JavaScript.</p>
+                    <a href="#"><i class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </div>
+            <div class="project">
+                <img src="Images/todo-list.png" alt="">
+                <div class="layer">
+                    <h3>To-Do List App</h3>
+                    <p>A simple to-do list application that allows users to add, edit, and delete tasks using JavaScript.</p>
+                    <a href="#"><i class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </div>
+            <div class="project">
+                <img src="Images/baroque.png" alt="">
+                <div class="layer">
+                    <h3>Baroque E-commerce Website</h3>
+                    <p>An e-commerce website for a fashion brand using HTML, CSS, and JavaScript.</p>
+                    <a href="#"><i class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </div>
+            <div class="project">
+                <img src="Images/random-no.png" alt="">
+                <div class="layer">
+                    <h3>Random Password Generator</h3>
+                    <p>A simple web application that generates random passwords based on user-defined criteria.</p>
+                    <a href="#"><i class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="see-more">See more</a>
+ </div>
+<!-- ------------contact section ----------- --> 
+    <div id="contact">
+        <div class="container">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="bi bi-send"></i>aliahmad200422@gmail.com</p>
+                <p><i class="bi bi-telephone-outbound"></i>+92 326 0113160</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/ali.mughal.943843"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.instagram.com/ali_mughal.007/"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/ali-ahmad-77655a385/"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://github.com/aliahmad-04"><i class="bi bi-github"></i></a>
+                </div>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea rows="6" name="Message" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Ali Ahmad. All rights reserved.<i class="bi bi-heart"></i></p>
+        </div>
+    </div>
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- Local script to toggle the mobile menu -->
+    <script src="script.js"></script>
+</body>
+</html>
